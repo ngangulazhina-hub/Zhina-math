@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Zhina Math",
+  "short_name": "Zhina Math",
+  "description": "An independent scientific mathematics workspace.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f6fb",
+  "theme_color": "#f3f6fb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

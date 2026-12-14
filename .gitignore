@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+dist/
+.output/
+.vercel/
+.tanstack/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Editor / operating system
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Platform workspace metadata (not part of the standalone app)
+.grok/
+AGENTS.md
+
+# Logs and temporary files
+*.log
+npm-debug.log*

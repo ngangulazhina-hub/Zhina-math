@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Zhina Math",
+      "hasCanvas": false,
+      "bodyTextLen": 368,
+      "bodyTextHash": "9f451bcc606bc358cf00b26ebd50d5d969c858af6a42bc201e90bfc7fd61064f",
+      "bodyTextPrefix": "Zhina Math One screen for each kind of problem. Deg Rad Calculat",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Zhina Math",
+      "hasCanvas": false,
+      "bodyTextLen": 331,
+      "bodyTextHash": "0ab8445dbcb23f0d1400b57558213d2c0b946d34765e55b889855e1521f94298",
+      "bodyTextPrefix": "Zhina Math Deg Rad Calculate Solve Systems Graph Matrix Calculus",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
