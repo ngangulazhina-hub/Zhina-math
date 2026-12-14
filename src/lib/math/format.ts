@@ -26,7 +26,7 @@ export function nearFraction(
 ): { num: number; den: number } | null {
   if (!Number.isFinite(n)) return null;
   const sign = n < 0 ? -1 : 1;
-  let target = Math.abs(n);
+  const target = Math.abs(n);
   if (Math.abs(target - Math.round(target)) < 1e-9) {
     return { num: sign * Math.round(target), den: 1 };
   }

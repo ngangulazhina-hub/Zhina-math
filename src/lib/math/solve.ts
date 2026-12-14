@@ -438,7 +438,7 @@ function rootsFromComplex(coeffs: number[]): Omit<Root, "mult">[] {
           : formatNumberRich(x);
       const value = frac && Math.abs(evalPoly(coeffs, frac.num / frac.den)) < 1e-6 ? frac.num / frac.den : x;
       out.push({ value, exact, complex: null });
-    } else if (r.im > 0 || true) {
+    } else {
       out.push({
         value: r.re,
         exact: formatComplexPair(snap(r.re), snap(r.im)),
